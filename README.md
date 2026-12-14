@@ -1,6 +1,6 @@
-# Cinema TV
+# Showglow
 
-Homepage en privacyverklaring van Cinema TV, een persoonlijke app voor Android TV.
+Homepage en privacyverklaring van Showglow, een persoonlijke app voor Android TV.
 
-- Homepage: https://cinematv-app.github.io/
-- Privacy: https://cinematv-app.github.io/privacy/
+- Homepage: https://showglow.github.io/
+- Privacy: https://showglow.github.io/privacy/
